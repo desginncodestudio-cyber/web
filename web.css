@@ -1,0 +1,51 @@
+.work-page {
+  background: #0d0d0d;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.work-page h2 {
+  color: #00bcd4;
+  font-size: 2.3em;
+  margin-bottom: 30px;
+}
+
+.work-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.work-gallery img,
+.work-gallery video {
+  width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  transition: transform 0.3s;
+}
+
+.work-gallery img:hover,
+.work-gallery video:hover {
+  transform: scale(1.05);
+}
+
+.work-gallery video {
+  outline: none;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 10px 25px;
+  border-radius: 25px;
+  border: 1px solid #00bcd4;
+  color: #00bcd4;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.back-btn:hover {
+  background: #00bcd4;
+  color: #0d0d0d;
+}
